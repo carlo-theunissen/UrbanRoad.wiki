@@ -1,5 +1,5 @@
 # Adding new levels
-New levels are made really easily with excel. Make your level layout and export it als a csv.
+New levels are made really easily with excel. Make your level layout and export it as a csv.
 
 ### How to add your levels into the game
 1. Place your csv in the Resources/config/level folder with a name like: level_*.csv (the star can be replaced with every level id you would like to give it)
